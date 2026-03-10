@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VPN - Virtual Private Network</title>
+<link rel="stylesheet" href="../style/styleVPN.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>VPN (Virtual Private Network)</h1>
+<p>Conexiones seguras a través de redes públicas</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es una VPN?</h2>
+
+<p>
+
+Una VPN (Virtual Private Network) es una tecnología que permite crear una conexión segura y cifrada entre dos redes o dispositivos a través de Internet.
+
+</p>
+
+<p>
+
+Esto permite que los datos viajen de forma privada como si los dispositivos estuvieran conectados dentro de la misma red local.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve una VPN?</h2>
+
+<ul>
+
+<li>Conectar sucursales de una empresa</li>
+<li>Permitir acceso remoto seguro a empleados</li>
+<li>Proteger la información que viaja por Internet</li>
+<li>Acceder a recursos internos de una red</li>
+<li>Mejorar la privacidad de la conexión</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona una VPN</h2>
+
+<p>
+
+Una VPN crea un túnel seguro entre dos dispositivos mediante cifrado.
+
+</p>
+
+<p>
+
+Cuando un dispositivo envía datos a través de la VPN:
+
+</p>
+
+<ul>
+
+<li>Los datos se cifran</li>
+<li>Se envían a través de Internet</li>
+<li>El dispositivo remoto los descifra</li>
+
+</ul>
+
+<p>
+
+Esto evita que terceros puedan ver o modificar la información transmitida.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de VPN</h2>
+
+<ul>
+
+<li><b>VPN de acceso remoto</b> → permite que usuarios se conecten a una red empresarial desde cualquier lugar.</li>
+
+<li><b>VPN sitio a sitio</b> → conecta dos redes completas entre sí.</li>
+
+<li><b>VPN cliente a servidor</b> → un dispositivo individual se conecta a un servidor VPN.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de arquitectura VPN</h2>
+
+<pre>
+
+Red Oficina A
+      |
+   Router VPN
+      |
+   Internet
+      |
+   Router VPN
+      |
+Red Oficina B
+
+</pre>
+
+<p>
+
+Los routers establecen un túnel seguro que conecta ambas redes como si fueran una sola.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Protocolos VPN comunes</h2>
+
+<ul>
+
+<li>IPsec</li>
+<li>OpenVPN</li>
+<li>L2TP</li>
+<li>PPTP</li>
+<li>WireGuard</li>
+
+</ul>
+
+</div>
+
+<div class="card">
+
+<h2>IPsec (Internet Protocol Security)</h2>
+
+<p>
+
+IPsec es uno de los protocolos VPN más utilizados en redes empresariales.
+
+</p>
+
+<p>
+
+Funciona en la capa de red del modelo OSI y proporciona autenticación, integridad y cifrado de datos.
+
+</p>
+
+<p>
+
+Es comúnmente utilizado en VPN sitio a sitio entre routers o firewalls.
+
+</p>
+
+<ul>
+
+<li>Alta seguridad</li>
+<li>Compatible con la mayoría de dispositivos de red</li>
+<li>Puede ser complejo de configurar</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>OpenVPN</h2>
+
+<p>
+
+OpenVPN es un protocolo VPN de código abierto muy popular.
+
+</p>
+
+<p>
+
+Utiliza SSL/TLS para el intercambio de claves y puede funcionar a través de puertos TCP o UDP.
+
+</p>
+
+<ul>
+
+<li>Muy seguro</li>
+<li>Altamente configurable</li>
+<li>Compatible con múltiples sistemas operativos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>L2TP (Layer 2 Tunneling Protocol)</h2>
+
+<p>
+
+L2TP es un protocolo de túnel que normalmente se utiliza junto con IPsec para proporcionar cifrado.
+
+</p>
+
+<p>
+
+Por sí solo no proporciona seguridad, por lo que suele implementarse como L2TP/IPsec.
+
+</p>
+
+<ul>
+
+<li>Compatible con muchos sistemas</li>
+<li>Configuración relativamente sencilla</li>
+<li>Depende de IPsec para seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>PPTP (Point-to-Point Tunneling Protocol)</h2>
+
+<p>
+
+PPTP es uno de los protocolos VPN más antiguos.
+
+</p>
+
+<p>
+
+Fue ampliamente utilizado en versiones antiguas de Windows, pero actualmente se considera inseguro.
+
+</p>
+
+<ul>
+
+<li>Configuración sencilla</li>
+<li>Alta velocidad</li>
+<li>Bajo nivel de seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>WireGuard</h2>
+
+<p>
+
+WireGuard es un protocolo VPN moderno diseñado para ser simple, rápido y seguro.
+
+</p>
+
+<p>
+
+Utiliza criptografía moderna y tiene una configuración mucho más sencilla que otros protocolos VPN.
+
+</p>
+
+<ul>
+
+<li>Muy rápido</li>
+<li>Configuración simple</li>
+<li>Alta seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de uso de VPN</h2>
+
+<p>
+
+Un empleado trabaja desde su casa y necesita acceder a servidores de la empresa.
+
+</p>
+
+<p>
+
+El usuario se conecta a la VPN corporativa y su computadora pasa a formar parte de la red interna de la empresa.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de usar VPN</h2>
+
+<ul>
+
+<li>Conexiones seguras a través de Internet</li>
+<li>Protección de datos mediante cifrado</li>
+<li>Acceso remoto a recursos de red</li>
+<li>Mayor privacidad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de VPN</h2>
+
+<ul>
+
+<li>Puede reducir la velocidad de conexión</li>
+<li>Configuración más compleja</li>
+<li>Dependencia de la conexión a Internet</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Utilizar protocolos seguros como IPsec o WireGuard</li>
+<li>Usar autenticación fuerte</li>
+<li>Actualizar regularmente los equipos de red</li>
+<li>Monitorear conexiones VPN activas</li>
+<li>Limitar acceso solo a los recursos necesarios</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Seguridad de Red</p>
+
+</footer>
+
+</body>
+
+</html>

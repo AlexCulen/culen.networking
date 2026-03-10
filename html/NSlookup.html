@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comando Nslookup</title>
+<link rel="stylesheet" href="../style/styleNslookup.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Nslookup</h1>
+<p>Herramienta para consultar servidores DNS</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Nslookup?</h2>
+
+<p>
+
+El comando <b>nslookup</b> (Name Server Lookup) es una herramienta utilizada para consultar servidores DNS y obtener información sobre dominios y direcciones IP.
+
+</p>
+
+<p>
+
+Permite verificar la resolución de nombres en una red y diagnosticar problemas relacionados con DNS.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Consultar direcciones IP de un dominio</li>
+<li>Verificar servidores DNS</li>
+<li>Diagnosticar problemas de resolución de nombres</li>
+<li>Consultar registros DNS</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Nslookup en Windows</h2>
+
+<p>
+
+En sistemas Windows el comando nslookup se ejecuta desde el símbolo del sistema (CMD).
+
+</p>
+
+<pre>
+
+nslookup google.com
+
+</pre>
+
+<p>
+
+Este comando consulta el servidor DNS configurado y devuelve la dirección IP asociada al dominio.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de resultado en Windows</h2>
+
+<pre>
+
+Server:  dns.local
+Address: 192.168.1.1
+
+Name:    google.com
+Address: 142.250.190.14
+
+</pre>
+
+<p>
+
+Esto indica que el servidor DNS resolvió el dominio y devolvió su dirección IP.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Nslookup en Linux</h2>
+
+<p>
+
+En sistemas Linux el comando nslookup funciona de manera similar.
+
+</p>
+
+<pre>
+
+nslookup google.com
+
+</pre>
+
+<p>
+
+Mostrará la dirección IP del dominio consultado utilizando el servidor DNS configurado en el sistema.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Consultar un servidor DNS específico</h2>
+
+<pre>
+
+nslookup google.com 8.8.8.8
+
+</pre>
+
+<p>
+
+Este comando consulta el dominio utilizando el servidor DNS especificado.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Modo interactivo</h2>
+
+<p>
+
+Nslookup puede ejecutarse en modo interactivo para realizar múltiples consultas.
+
+</p>
+
+<pre>
+
+nslookup
+> google.com
+> facebook.com
+> exit
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Consultar registros DNS específicos</h2>
+
+<pre>
+
+nslookup -type=A google.com
+nslookup -type=MX gmail.com
+nslookup -type=NS google.com
+
+</pre>
+
+<p>
+
+Estos comandos permiten consultar diferentes tipos de registros DNS.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de registros DNS comunes</h2>
+
+<ul>
+
+<li>A → dirección IPv4</li>
+<li>AAAA → dirección IPv6</li>
+<li>MX → servidor de correo</li>
+<li>NS → servidor DNS del dominio</li>
+<li>CNAME → alias de dominio</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permite verificar resolución DNS</li>
+<li>Ayuda a diagnosticar problemas de red</li>
+<li>Está disponible en Windows y Linux</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Solo consulta información DNS</li>
+<li>No analiza conectividad de red</li>
+<li>Puede depender de la configuración del servidor DNS</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Usar nslookup para verificar problemas de DNS</li>
+<li>Probar consultas con diferentes servidores DNS</li>
+<li>Combinar con herramientas como ping y traceroute</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Herramientas de Diagnóstico</p>
+
+</footer>
+
+</body>
+
+</html>

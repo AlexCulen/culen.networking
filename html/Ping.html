@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comando Ping</title>
+<link rel="stylesheet" href="../style/stylePing.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Comando Ping</h1>
+<p>Herramienta básica de diagnóstico de red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Ping?</h2>
+
+<p>
+
+El comando <b>ping</b> es una herramienta de diagnóstico utilizada para comprobar la conectividad entre dos dispositivos en una red.
+
+</p>
+
+<p>
+
+Ping envía paquetes ICMP (Internet Control Message Protocol) a un destino y espera recibir una respuesta.
+
+</p>
+
+<p>
+
+Si el dispositivo responde, significa que existe conectividad entre ambos equipos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve Ping?</h2>
+
+<ul>
+
+<li>Verificar conectividad entre dispositivos</li>
+<li>Comprobar si un servidor está activo</li>
+<li>Medir el tiempo de respuesta de la red</li>
+<li>Detectar problemas de conectividad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona Ping</h2>
+
+<p>
+
+Cuando se ejecuta el comando ping, el equipo envía un paquete ICMP Echo Request al destino.
+
+</p>
+
+<p>
+
+Si el destino está disponible, responde con un paquete ICMP Echo Reply.
+
+</p>
+
+<pre>
+
+Equipo A → ICMP Echo Request → Equipo B
+Equipo B → ICMP Echo Reply   → Equipo A
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ping en Windows</h2>
+
+<p>
+
+En sistemas Windows el comando ping se ejecuta desde el símbolo del sistema (CMD).
+
+</p>
+
+<pre>
+
+ping 8.8.8.8
+
+</pre>
+
+<p>
+
+Esto enviará paquetes al servidor indicado y mostrará el tiempo de respuesta.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ping en Linux</h2>
+
+<p>
+
+En Linux el comando se ejecuta desde la terminal.
+
+</p>
+
+<pre>
+
+ping 8.8.8.8
+
+</pre>
+
+<p>
+
+A diferencia de Windows, en Linux el ping continúa enviando paquetes hasta que se detiene manualmente.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Windows</h2>
+
+<pre>
+
+ping -n 4 8.8.8.8     → enviar 4 paquetes
+ping -t 8.8.8.8       → ping continuo
+ping -l 1000 8.8.8.8  → tamaño del paquete
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Linux</h2>
+
+<pre>
+
+ping -c 4 8.8.8.8     → enviar 4 paquetes
+ping -i 2 8.8.8.8     → intervalo entre paquetes
+ping -s 1000 8.8.8.8  → tamaño del paquete
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Interpretación de resultados</h2>
+
+<pre>
+
+Reply from 8.8.8.8:
+bytes=32 time=15ms TTL=118
+
+</pre>
+
+<ul>
+
+<li><b>bytes</b> → tamaño del paquete</li>
+<li><b>time</b> → tiempo de respuesta</li>
+<li><b>TTL</b> → número de saltos restantes</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Posibles resultados</h2>
+
+<ul>
+
+<li>Respuesta correcta → conectividad funcionando</li>
+<li>Tiempo de espera agotado → destino no responde</li>
+<li>Host inaccesible → problema de enrutamiento</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de Ping</h2>
+
+<ul>
+
+<li>Herramienta simple y rápida</li>
+<li>Disponible en casi todos los sistemas</li>
+<li>Permite detectar problemas de red fácilmente</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Algunos dispositivos bloquean ICMP</li>
+<li>No detecta todos los problemas de red</li>
+<li>Solo prueba conectividad básica</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Usar ping para pruebas iniciales de conectividad</li>
+<li>Combinar con otras herramientas como traceroute</li>
+<li>Verificar firewall si no hay respuesta</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Herramientas de Diagnóstico</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ACL - Access Control List</title>
+<link rel="stylesheet" href="../style/styleACL.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>ACL (Access Control List)</h1>
+<p>Control de acceso y filtrado de tráfico en redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es una ACL?</h2>
+
+<p>
+
+Una ACL (Access Control List) es un conjunto de reglas que se utilizan para controlar el tráfico que entra o sale de un dispositivo de red.
+
+</p>
+
+<p>
+
+Las ACL permiten filtrar paquetes basándose en criterios como dirección IP, protocolo o puerto.
+
+</p>
+
+<p>
+
+Son utilizadas principalmente en routers, switches y firewalls para implementar políticas de seguridad.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirven las ACL?</h2>
+
+<ul>
+
+<li>Controlar el acceso a una red</li>
+<li>Permitir o bloquear tráfico específico</li>
+<li>Proteger recursos de red</li>
+<li>Aplicar políticas de seguridad</li>
+<li>Controlar acceso entre diferentes VLANs</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funcionan las ACL</h2>
+
+<p>
+
+Las ACL funcionan evaluando los paquetes de red en orden secuencial según las reglas configuradas.
+
+</p>
+
+<p>
+
+Cuando un paquete coincide con una regla, se ejecuta la acción definida:
+
+</p>
+
+<ul>
+
+<li>Permit (permitir tráfico)</li>
+<li>Deny (bloquear tráfico)</li>
+
+</ul>
+
+<p>
+
+Si ningún paquete coincide con las reglas, se aplica una regla implícita llamada:
+
+</p>
+
+<pre>
+
+deny all
+
+</pre>
+
+<p>
+
+Esto significa que todo el tráfico no permitido explícitamente será bloqueado.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de ACL</h2>
+
+<ul>
+
+<li><b>ACL estándar</b> → filtran tráfico basándose solo en la dirección IP origen.</li>
+
+<li><b>ACL extendidas</b> → permiten filtrar por dirección IP origen, destino, protocolo y puerto.</li>
+
+<li><b>ACL nombradas</b> → utilizan nombres en lugar de números para identificar las reglas.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de ACL estándar</h2>
+
+<pre>
+
+access-list 10 permit 192.168.1.0 0.0.0.255
+access-list 10 deny any
+
+</pre>
+
+<p>
+
+Esta ACL permite tráfico desde la red 192.168.1.0 y bloquea el resto.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de ACL extendida</h2>
+
+<pre>
+
+access-list 100 permit tcp 192.168.1.0 0.0.0.255 any eq 80
+access-list 100 deny ip any any
+
+</pre>
+
+<p>
+
+Esto permite tráfico HTTP desde la red 192.168.1.0 hacia cualquier destino.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Aplicar ACL a una interfaz</h2>
+
+<pre>
+
+interface GigabitEthernet0/1
+ip access-group 100 in
+
+</pre>
+
+<p>
+
+Esto aplica la ACL número 100 a una interfaz de red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de las ACL</h2>
+
+<ul>
+
+<li>Mejor control del tráfico de red</li>
+<li>Mayor seguridad</li>
+<li>Permiten implementar políticas de acceso</li>
+<li>Filtrado eficiente de tráfico</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de las ACL</h2>
+
+<ul>
+
+<li>Configuraciones complejas en redes grandes</li>
+<li>Errores de configuración pueden bloquear tráfico legítimo</li>
+<li>Difíciles de administrar sin documentación</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Documentar todas las reglas</li>
+<li>Ordenar correctamente las reglas</li>
+<li>Aplicar el principio de mínimo acceso</li>
+<li>Probar las reglas antes de aplicarlas en producción</li>
+<li>Usar ACL extendidas cuando sea necesario mayor control</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Seguridad de Red</p>
+
+</footer>
+
+</body>
+
+</html>

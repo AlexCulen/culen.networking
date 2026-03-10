@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NAT - Network Address Translation</title>
+<link rel="stylesheet" href="../style/styleNAT.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>NAT (Network Address Translation)</h1>
+<p>Traducción de direcciones en redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es NAT?</h2>
+
+<p>
+
+NAT (Network Address Translation) es una tecnología utilizada en redes para modificar direcciones IP en los paquetes que pasan por un router o firewall.
+
+</p>
+
+<p>
+
+Permite que múltiples dispositivos de una red privada compartan una sola dirección IP pública para acceder a Internet.
+
+</p>
+
+<p>
+
+NAT es ampliamente utilizado en redes domésticas y empresariales para conservar direcciones IPv4 y mejorar la seguridad de la red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve NAT?</h2>
+
+<ul>
+
+<li>Permitir que múltiples dispositivos accedan a Internet usando una sola IP pública</li>
+<li>Ocultar direcciones IP internas</li>
+<li>Reducir el consumo de direcciones IPv4 públicas</li>
+<li>Permitir acceso a servicios internos desde Internet</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona NAT</h2>
+
+<p>
+
+Cuando un dispositivo de la red interna envía un paquete hacia Internet, el router reemplaza la dirección IP privada del dispositivo con la dirección IP pública del router.
+
+</p>
+
+<p>
+
+El router mantiene una tabla de traducción que relaciona las conexiones internas con las externas.
+
+</p>
+
+<p>
+
+Cuando la respuesta llega desde Internet, el router utiliza esta tabla para enviar el paquete al dispositivo correcto dentro de la red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de funcionamiento</h2>
+
+<pre>
+
+PC interna
+IP: 192.168.1.10
+        |
+        |
+Router con NAT
+IP pública: 200.50.100.25
+        |
+        |
+Internet
+
+</pre>
+
+<p>
+
+El router traduce la dirección IP privada 192.168.1.10 a la IP pública 200.50.100.25.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de NAT</h2>
+
+<ul>
+
+<li><b>NAT estático</b></li>
+<li><b>NAT dinámico</b></li>
+<li><b>PAT (Port Address Translation)</b></li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>NAT estático</h2>
+
+<p>
+
+El NAT estático crea una relación fija entre una dirección IP privada y una dirección IP pública.
+
+</p>
+
+<p>
+
+Se utiliza normalmente para publicar servidores internos en Internet.
+
+</p>
+
+<pre>
+
+192.168.1.10  →  200.50.100.10
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>NAT dinámico</h2>
+
+<p>
+
+El NAT dinámico utiliza un conjunto de direcciones IP públicas para traducir direcciones IP privadas.
+
+</p>
+
+<p>
+
+Cuando un dispositivo necesita acceder a Internet, el router asigna temporalmente una IP pública disponible del grupo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>PAT (Port Address Translation)</h2>
+
+<p>
+
+PAT es el tipo de NAT más común y también se conoce como NAT Overload.
+
+</p>
+
+<p>
+
+Permite que múltiples dispositivos compartan una sola dirección IP pública diferenciando las conexiones mediante números de puerto.
+
+</p>
+
+<pre>
+
+192.168.1.10:5000 → 200.50.100.25:30001
+192.168.1.11:5001 → 200.50.100.25:30002
+192.168.1.12:5002 → 200.50.100.25:30003
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de NAT</h2>
+
+<ul>
+
+<li>Ahorro de direcciones IPv4 públicas</li>
+<li>Mayor seguridad al ocultar la red interna</li>
+<li>Permite compartir una IP pública</li>
+<li>Facilita el acceso a Internet en redes privadas</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de NAT</h2>
+
+<ul>
+
+<li>Puede generar problemas con algunos protocolos</li>
+<li>Complica ciertas conexiones entrantes</li>
+<li>Aumenta la carga de procesamiento del router</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Utilizar PAT para redes grandes</li>
+<li>Documentar las traducciones NAT configuradas</li>
+<li>Usar NAT estático solo cuando sea necesario</li>
+<li>Combinar NAT con firewall para mayor seguridad</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Servicios de Red</p>
+
+</footer>
+
+</body>
+
+</html>

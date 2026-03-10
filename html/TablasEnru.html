@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tablas de Enrutamiento</title>
+<link rel="stylesheet" href="../style/styleTablas.css">
+
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Tablas de Enrutamiento</h1>
+<p>Conceptos fundamentales para el funcionamiento del routing en redes</p>
+
+</header>
+
+<nav>
+
+<a href="#quees">Qué es</a>
+<a href="#funcion">Para qué sirve</a>
+<a href="#estructura">Estructura</a>
+<a href="#implementacion">Implementación</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#desventajas">Desventajas</a>
+<a href="#ejemplo">Ejemplo</a>
+
+</nav>
+
+<section id="quees">
+
+<div class="card">
+
+<h2>¿Qué es una Tabla de Enrutamiento?</h2>
+
+<p>
+Una tabla de enrutamiento es una lista de rutas que utiliza un router o dispositivo de red para determinar a dónde enviar los paquetes de datos.
+</p>
+
+<p>
+Cada vez que un paquete llega a un router, este consulta su tabla de enrutamiento para decidir cuál es la mejor ruta hacia el destino.
+</p>
+
+</div>
+
+</section>
+
+<section id="funcion">
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Determinar la mejor ruta hacia una red destino</li>
+<li>Permitir la comunicación entre diferentes redes</li>
+<li>Optimizar el tráfico de red</li>
+<li>Reducir el tiempo de envío de paquetes</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="estructura">
+
+<div class="card">
+
+<h2>Estructura de una Tabla de Enrutamiento</h2>
+
+<p>
+Una tabla de enrutamiento generalmente contiene la siguiente información:
+</p>
+
+<ul>
+
+<li>Red destino</li>
+<li>Máscara de red</li>
+<li>Siguiente salto (Next Hop)</li>
+<li>Interfaz de salida</li>
+<li>Métrica o costo de la ruta</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="implementacion">
+
+<div class="card">
+
+<h2>¿Cómo se implementa?</h2>
+
+<p>
+Las tablas de enrutamiento pueden llenarse de diferentes maneras:
+</p>
+
+<ul>
+
+<li>Rutas directamente conectadas</li>
+<li>Rutas estáticas configuradas manualmente</li>
+<li>Rutas dinámicas aprendidas mediante protocolos de enrutamiento</li>
+
+</ul>
+
+<p>Ejemplo de comando para ver la tabla de enrutamiento:</p>
+
+<pre>
+show ip route
+</pre>
+
+</div>
+
+</section>
+
+<section id="ventajas">
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permiten organizar el tráfico de red</li>
+<li>Facilitan la comunicación entre múltiples redes</li>
+<li>Optimización de rutas</li>
+<li>Permiten implementar diferentes estrategias de enrutamiento</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="desventajas">
+
+<div class="card">
+
+<h2>Desventajas</h2>
+
+<ul>
+
+<li>Pueden volverse complejas en redes grandes</li>
+<li>Errores en la tabla pueden causar fallas de conectividad</li>
+<li>Requieren mantenimiento en algunos casos</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="ejemplo">
+
+<div class="card">
+
+<h2>Ejemplo de Tabla de Enrutamiento</h2>
+
+<table>
+
+<tr>
+<th>Red Destino</th>
+<th>Máscara</th>
+<th>Next Hop</th>
+<th>Interfaz</th>
+</tr>
+
+<tr>
+<td>192.168.1.0</td>
+<td>255.255.255.0</td>
+<td>Directo</td>
+<td>GigabitEthernet0/1</td>
+</tr>
+
+<tr>
+<td>192.168.2.0</td>
+<td>255.255.255.0</td>
+<td>192.168.1.1</td>
+<td>GigabitEthernet0/0</td>
+</tr>
+
+<tr>
+<td>0.0.0.0</td>
+<td>0.0.0.0</td>
+<td>192.168.1.254</td>
+<td>GigabitEthernet0/0</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Redes - Enrutamiento</p>
+
+</footer>
+
+</body>
+
+</html>

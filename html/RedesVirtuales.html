@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redes Virtuales</title>
+<link rel="stylesheet" href="../style/styleRedesVirtuales.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Redes Virtuales</h1>
+<p>Conectividad entre máquinas virtuales y entornos virtualizados</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué son las redes virtuales?</h2>
+
+<p>
+
+Las <b>redes virtuales</b> son redes creadas mediante software que permiten conectar máquinas virtuales, contenedores o sistemas virtualizados entre sí.
+
+</p>
+
+<p>
+
+Funcionan de manera similar a una red física, pero se ejecutan dentro de un entorno virtual.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirven?</h2>
+
+<ul>
+
+<li>Conectar máquinas virtuales</li>
+<li>Simular infraestructuras de red</li>
+<li>Crear laboratorios de redes</li>
+<li>Aislar entornos de prueba</li>
+<li>Reducir costos de hardware</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funcionan</h2>
+
+<p>
+
+Las redes virtuales utilizan componentes de software que simulan dispositivos de red como switches, routers y adaptadores de red.
+
+</p>
+
+<pre>
+
+Host físico
+│
+├── Switch virtual
+│
+├── VM 1
+├── VM 2
+└── VM 3
+
+</pre>
+
+<p>
+
+Todas las máquinas virtuales conectadas al mismo switch virtual pueden comunicarse entre sí.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Componentes principales</h2>
+
+<ul>
+
+<li><b>Switch virtual</b> → conecta máquinas virtuales.</li>
+<li><b>Adaptador de red virtual</b> → interfaz de red de una máquina virtual.</li>
+<li><b>Router virtual</b> → permite conectar diferentes redes virtuales.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de redes virtuales</h2>
+
+<ul>
+
+<li>Red puente (Bridged)</li>
+<li>Red NAT</li>
+<li>Red Host-Only</li>
+<li>Red privada</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Red Bridged</h2>
+
+<p>
+
+En una red <b>Bridged</b> la máquina virtual se conecta directamente a la red física.
+
+</p>
+
+<p>
+
+Esto permite que la máquina virtual tenga una dirección IP dentro de la misma red que el host.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Red NAT</h2>
+
+<p>
+
+En una red <b>NAT</b> las máquinas virtuales utilizan la conexión del host para acceder a Internet.
+
+</p>
+
+<p>
+
+Las máquinas virtuales están en una red privada y el host realiza la traducción de direcciones.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Red Host-Only</h2>
+
+<p>
+
+En este tipo de red la comunicación solo es posible entre el host y las máquinas virtuales.
+
+</p>
+
+<p>
+
+No existe conexión directa con Internet ni con la red física.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de las redes virtuales</h2>
+
+<ul>
+
+<li>Permiten crear laboratorios sin hardware adicional</li>
+<li>Facilitan pruebas de configuración de red</li>
+<li>Permiten aislar entornos</li>
+<li>Flexibilidad en la configuración</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Dependen de los recursos del host</li>
+<li>El rendimiento puede ser menor que en redes físicas</li>
+<li>Requieren conocimientos de virtualización</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Uso en administración de redes</h2>
+
+<p>
+
+Los administradores de redes utilizan redes virtuales para simular infraestructuras completas de red.
+
+</p>
+
+<p>
+
+Esto permite probar configuraciones de routers, switches, firewalls y servidores antes de implementarlas en producción.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Separar redes de producción y laboratorio</li>
+<li>Asignar correctamente direcciones IP</li>
+<li>Monitorear el tráfico de red</li>
+<li>Documentar la topología virtual</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Virtualización</p>
+
+</footer>
+
+</body>
+
+</html>

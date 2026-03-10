@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DNS - Domain Name System</title>
+<link rel="stylesheet" href="../style/styleDNS.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>DNS (Domain Name System)</h1>
+<p>Resolución de nombres de dominio en redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es DNS?</h2>
+
+<p>
+
+DNS (Domain Name System) es un sistema utilizado en redes para traducir nombres de dominio en direcciones IP.
+
+</p>
+
+<p>
+
+Los usuarios normalmente acceden a servicios utilizando nombres fáciles de recordar como <b>www.ejemplo.com</b>, pero los dispositivos de red se comunican utilizando direcciones IP.
+
+</p>
+
+<p>
+
+DNS actúa como una especie de "agenda" que permite encontrar la dirección IP asociada a un nombre de dominio.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve DNS?</h2>
+
+<ul>
+
+<li>Traducir nombres de dominio a direcciones IP</li>
+<li>Facilitar el acceso a servicios en Internet</li>
+<li>Organizar dominios de forma jerárquica</li>
+<li>Permitir la localización de servidores</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona DNS</h2>
+
+<p>
+
+Cuando un usuario escribe un nombre de dominio en un navegador, el sistema realiza una consulta DNS para obtener la dirección IP correspondiente.
+
+</p>
+
+<p>
+
+Una vez obtenida la dirección IP, el dispositivo puede conectarse al servidor correcto.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Proceso de resolución DNS</h2>
+
+<pre>
+
+1. Usuario solicita www.ejemplo.com
+2. El cliente consulta al servidor DNS
+3. El servidor DNS busca la dirección IP
+4. Devuelve la IP al cliente
+5. El cliente se conecta al servidor
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de resolución</h2>
+
+<pre>
+
+Dominio: www.ejemplo.com
+
+Dirección IP:
+93.184.216.34
+
+</pre>
+
+<p>
+
+El servidor DNS traduce el nombre del dominio en su dirección IP correspondiente.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de servidores DNS</h2>
+
+<ul>
+
+<li><b>Servidor DNS recursivo</b> → realiza consultas en nombre del cliente.</li>
+
+<li><b>Servidor DNS autoritativo</b> → contiene la información oficial del dominio.</li>
+
+<li><b>Servidor raíz</b> → primer nivel de la jerarquía DNS.</li>
+
+<li><b>Servidor TLD</b> → administra dominios de nivel superior como .com, .org o .net.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de registros DNS</h2>
+
+<ul>
+
+<li><b>A</b> → asocia un dominio a una dirección IPv4.</li>
+
+<li><b>AAAA</b> → asocia un dominio a una dirección IPv6.</li>
+
+<li><b>CNAME</b> → alias de un dominio.</li>
+
+<li><b>MX</b> → indica servidores de correo.</li>
+
+<li><b>NS</b> → define los servidores DNS del dominio.</li>
+
+<li><b>TXT</b> → información adicional del dominio.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de registros DNS</h2>
+
+<pre>
+
+ejemplo.com      A      192.168.1.10
+www.ejemplo.com  CNAME  ejemplo.com
+ejemplo.com      MX     mail.ejemplo.com
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de DNS</h2>
+
+<ul>
+
+<li>Facilita el uso de Internet</li>
+<li>Permite utilizar nombres fáciles de recordar</li>
+<li>Permite cambiar la IP de un servidor sin cambiar el dominio</li>
+<li>Organiza los dominios de forma jerárquica</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de DNS</h2>
+
+<ul>
+
+<li>Dependencia de servidores DNS</li>
+<li>Posibles ataques como DNS Spoofing</li>
+<li>Puede generar retrasos si las consultas son lentas</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Utilizar servidores DNS confiables</li>
+<li>Configurar servidores DNS redundantes</li>
+<li>Proteger los servidores contra ataques</li>
+<li>Monitorear consultas DNS</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Servicios de Red</p>
+
+</footer>
+
+</body>
+
+</html>

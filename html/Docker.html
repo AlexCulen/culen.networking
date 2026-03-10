@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Docker</title>
+<link rel="stylesheet" href="../style/styleDocker.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Docker</h1>
+<p>Plataforma de contenedores para aplicaciones y redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Docker?</h2>
+
+<p>
+
+<b>Docker</b> es una plataforma de virtualización basada en contenedores que permite ejecutar aplicaciones y servicios en entornos aislados llamados contenedores.
+
+</p>
+
+<p>
+
+A diferencia de las máquinas virtuales, los contenedores comparten el sistema operativo del host, lo que los hace más ligeros y rápidos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Ejecutar aplicaciones en contenedores</li>
+<li>Crear entornos aislados</li>
+<li>Desplegar servicios rápidamente</li>
+<li>Simular infraestructuras de red</li>
+<li>Facilitar el desarrollo y pruebas</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Qué es un contenedor</h2>
+
+<p>
+
+Un contenedor es un entorno aislado que incluye una aplicación y todas sus dependencias necesarias para ejecutarse.
+
+</p>
+
+<pre>
+
+Servidor físico
+│
+├── Docker Engine
+│
+├── Contenedor 1 (Servidor Web)
+├── Contenedor 2 (Base de Datos)
+└── Contenedor 3 (DNS)
+
+</pre>
+
+<p>
+
+Los contenedores se ejecutan sobre el motor de Docker llamado <b>Docker Engine</b>.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Componentes principales de Docker</h2>
+
+<ul>
+
+<li><b>Docker Engine</b> → motor que ejecuta contenedores.</li>
+<li><b>Docker Images</b> → plantillas para crear contenedores.</li>
+<li><b>Docker Containers</b> → instancias en ejecución de una imagen.</li>
+<li><b>Docker Hub</b> → repositorio de imágenes.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Instalación en Linux</h2>
+
+<pre>
+
+sudo apt update
+sudo apt install docker.io
+
+</pre>
+
+<p>
+
+Luego se puede iniciar el servicio de Docker.
+
+</p>
+
+<pre>
+
+sudo systemctl start docker
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Instalación en Windows</h2>
+
+<p>
+
+En Windows se utiliza <b>Docker Desktop</b>, que incluye Docker Engine y herramientas de administración.
+
+</p>
+
+<p>
+
+Requiere que esté habilitada la virtualización o el subsistema WSL.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comandos básicos de Docker</h2>
+
+<pre>
+
+docker run nginx
+docker ps
+docker images
+docker stop ID
+
+</pre>
+
+<p>
+
+Estos comandos permiten ejecutar contenedores, ver contenedores activos y administrar imágenes.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Redes en Docker</h2>
+
+<p>
+
+Docker permite crear redes virtuales para conectar contenedores entre sí.
+
+</p>
+
+<ul>
+
+<li>Bridge Network</li>
+<li>Host Network</li>
+<li>Overlay Network</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de redes</h2>
+
+<ul>
+
+<li><b>Bridge</b> → red interna entre contenedores.</li>
+
+<li><b>Host</b> → el contenedor utiliza directamente la red del host.</li>
+
+<li><b>Overlay</b> → permite redes entre contenedores en múltiples hosts.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de Docker</h2>
+
+<ul>
+
+<li>Muy ligero comparado con máquinas virtuales</li>
+<li>Inicio rápido de servicios</li>
+<li>Portabilidad entre sistemas</li>
+<li>Ideal para microservicios</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Menor aislamiento que una máquina virtual</li>
+<li>Requiere conocimientos de contenedores</li>
+<li>Depende del sistema operativo del host</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Uso en administración de redes</h2>
+
+<p>
+
+Docker se utiliza para desplegar servicios de red como servidores web, DNS, bases de datos o herramientas de monitoreo.
+
+</p>
+
+<p>
+
+También es muy utilizado para crear laboratorios de pruebas y automatizar infraestructuras.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Utilizar imágenes oficiales</li>
+<li>Actualizar regularmente las imágenes</li>
+<li>Utilizar redes separadas para servicios</li>
+<li>Limitar los recursos de los contenedores</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Contenedores</p>
+
+</footer>
+
+</body>
+
+</html>

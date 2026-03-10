@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Traceroute y Tracert</title>
+<link rel="stylesheet" href="../style/styleTraceroute.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Traceroute / Tracert</h1>
+<p>Herramienta para analizar la ruta de los paquetes en la red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Traceroute?</h2>
+
+<p>
+
+Traceroute es una herramienta de diagnóstico de red utilizada para identificar el camino que recorren los paquetes desde un dispositivo origen hasta un destino en la red.
+
+</p>
+
+<p>
+
+Permite ver todos los routers o saltos intermedios que atraviesa un paquete antes de llegar a su destino.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Identificar la ruta que siguen los paquetes</li>
+<li>Detectar problemas en la red</li>
+<li>Identificar routers intermedios</li>
+<li>Medir el tiempo de respuesta entre saltos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona</h2>
+
+<p>
+
+Traceroute funciona enviando paquetes con valores crecientes de TTL (Time To Live).
+
+</p>
+
+<p>
+
+Cada router que recibe el paquete reduce el TTL en uno. Cuando el TTL llega a cero, el router descarta el paquete y envía una respuesta al origen.
+
+</p>
+
+<p>
+
+De esta forma se puede identificar cada salto en la ruta.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo del funcionamiento</h2>
+
+<pre>
+
+PC → Router 1 → Router 2 → Router 3 → Servidor
+
+</pre>
+
+<p>
+
+Traceroute mostrará cada uno de estos dispositivos junto con el tiempo de respuesta.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comando en Windows</h2>
+
+<p>
+
+En sistemas Windows se utiliza el comando <b>tracert</b>.
+
+</p>
+
+<pre>
+
+tracert 8.8.8.8
+
+</pre>
+
+<p>
+
+Este comando mostrará la ruta que siguen los paquetes hasta el destino.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comando en Linux</h2>
+
+<p>
+
+En Linux se utiliza el comando <b>traceroute</b>.
+
+</p>
+
+<pre>
+
+traceroute 8.8.8.8
+
+</pre>
+
+<p>
+
+Puede ser necesario instalar la herramienta si no está incluida en el sistema.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de resultado</h2>
+
+<pre>
+
+1   192.168.1.1     1 ms
+2   10.0.0.1        5 ms
+3   172.16.0.1      12 ms
+4   8.8.8.8         20 ms
+
+</pre>
+
+<p>
+
+Cada línea representa un salto en la red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Windows</h2>
+
+<pre>
+
+tracert -d 8.8.8.8   → no resuelve nombres DNS
+tracert -h 20        → máximo de saltos
+tracert -w 500       → tiempo de espera
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Linux</h2>
+
+<pre>
+
+traceroute -n 8.8.8.8   → no resolver nombres
+traceroute -m 20        → máximo de saltos
+traceroute -w 2         → tiempo de espera
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Interpretación de resultados</h2>
+
+<ul>
+
+<li>Cada línea representa un router o salto</li>
+<li>El tiempo indica la latencia entre el origen y ese salto</li>
+<li>Un símbolo * indica que no hubo respuesta</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permite visualizar la ruta de red</li>
+<li>Facilita la detección de problemas</li>
+<li>Ayuda a identificar cuellos de botella</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Algunos routers bloquean las respuestas</li>
+<li>No siempre muestra la ruta completa</li>
+<li>Puede verse afectado por firewalls</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Usar traceroute junto con ping</li>
+<li>Analizar saltos con latencias altas</li>
+<li>Verificar configuraciones de firewall si hay bloqueos</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Herramientas de Diagnóstico</p>
+
+</footer>
+
+</body>
+
+</html>

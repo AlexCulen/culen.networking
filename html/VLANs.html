@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VLAN - Redes Informáticas</title>
+<link rel="stylesheet" href="../style/styleVlan.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>VLAN (Virtual Local Area Network)</h1>
+<p>Conceptos fundamentales para Administradores de Redes</p>
+
+</header>
+
+<nav>
+
+<a href="#quees">Qué es</a>
+<a href="#funcion">Para qué sirve</a>
+<a href="#tipos">Tipos de VLAN</a>
+<a href="#puertos">Puertos</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#ejemplo">Ejemplo</a>
+
+</nav>
+
+<section id="quees">
+
+<div class="card">
+
+<h2>¿Qué es una VLAN?</h2>
+
+<p>
+Una VLAN (Virtual Local Area Network) es una red lógica creada dentro de una red física.
+Permite dividir una red en varias redes independientes aunque todos los dispositivos estén conectados al mismo switch.
+</p>
+
+<p>
+Esto significa que los dispositivos en diferentes VLAN no pueden comunicarse directamente entre sí sin un router o una configuración especial.
+</p>
+
+</div>
+
+</section>
+
+<section id="funcion">
+
+<div class="card">
+
+<h2>¿Para qué sirve una VLAN?</h2>
+
+<ul>
+<li>Segmentar redes grandes</li>
+<li>Mejorar la seguridad</li>
+<li>Reducir el tráfico de broadcast</li>
+<li>Separar departamentos dentro de una empresa</li>
+<li>Mejorar el rendimiento de la red</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="tipos">
+
+<div class="card">
+
+<h2>Tipos de VLAN</h2>
+
+<ul>
+
+<li><b>VLAN de datos</b>  
+Utilizada para el tráfico normal de los usuarios.</li>
+
+<li><b>VLAN de voz</b>  
+Utilizada para teléfonos IP.</li>
+
+<li><b>VLAN de administración</b>  
+Usada para administrar dispositivos de red.</li>
+
+<li><b>VLAN nativa</b>  
+VLAN utilizada en enlaces trunk para tráfico sin etiquetar.</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="puertos">
+
+<div class="card">
+
+<h2>Tipos de Puertos en VLAN</h2>
+
+<table>
+
+<tr>
+<th>Tipo de Puerto</th>
+<th>Descripción</th>
+</tr>
+
+<tr>
+<td>Access</td>
+<td>Puerto que pertenece a una sola VLAN</td>
+</tr>
+
+<tr>
+<td>Trunk</td>
+<td>Puerto que transporta múltiples VLAN entre switches</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="card">
+
+<h2>VLAN Tagging</h2>
+
+<p>
+El VLAN Tagging consiste en agregar una etiqueta a los paquetes para identificar a qué VLAN pertenecen.
+</p>
+
+<p>
+El estándar más utilizado es <b>IEEE 802.1Q</b>.
+</p>
+
+</div>
+
+</section>
+
+<section id="ventajas">
+
+<div class="card">
+
+<h2>Ventajas de usar VLAN</h2>
+
+<ul>
+
+<li>Mayor seguridad en la red</li>
+<li>Mejor organización de dispositivos</li>
+<li>Reducción de tráfico innecesario</li>
+<li>Administración más sencilla</li>
+<li>Mejor rendimiento de red</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="ejemplo">
+
+<div class="card">
+
+<h2>Ejemplo de VLAN en una empresa</h2>
+
+<table>
+
+<tr>
+<th>Departamento</th>
+<th>VLAN</th>
+</tr>
+
+<tr>
+<td>Administración</td>
+<td>VLAN 10</td>
+</tr>
+
+<tr>
+<td>Ventas</td>
+<td>VLAN 20</td>
+</tr>
+
+<tr>
+<td>IT</td>
+<td>VLAN 30</td>
+</tr>
+
+<tr>
+<td>Invitados</td>
+<td>VLAN 40</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Redes - VLAN</p>
+
+</footer>
+
+</body>
+
+</html>

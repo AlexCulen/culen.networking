@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wireshark</title>
+<link rel="stylesheet" href="../style/styleWireshark.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Wireshark</h1>
+<p>Herramienta de análisis de tráfico de red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Wireshark?</h2>
+
+<p>
+
+<b>Wireshark</b> es una herramienta de análisis de protocolos de red utilizada para capturar y examinar paquetes de datos que circulan por una red.
+
+</p>
+
+<p>
+
+Permite observar el tráfico de red en tiempo real y analizar cómo se comunican los dispositivos dentro de una red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Analizar tráfico de red</li>
+<li>Diagnosticar problemas de conectividad</li>
+<li>Detectar ataques o tráfico sospechoso</li>
+<li>Estudiar protocolos de red</li>
+<li>Monitorear comunicaciones entre dispositivos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona</h2>
+
+<p>
+
+Wireshark captura paquetes de datos desde una interfaz de red y los muestra organizados en una lista.
+
+</p>
+
+<p>
+
+Cada paquete puede analizarse en detalle para ver información como direcciones IP, puertos, protocolos y contenido del paquete.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Wireshark en Windows</h2>
+
+<p>
+
+En sistemas Windows Wireshark se instala mediante un instalador gráfico.
+
+</p>
+
+<p>
+
+Durante la instalación se instala también la librería <b>Npcap</b>, necesaria para capturar tráfico de red.
+
+</p>
+
+<p>
+
+Una vez instalado, se puede seleccionar una interfaz de red y comenzar la captura de paquetes.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Wireshark en Linux</h2>
+
+<p>
+
+En Linux Wireshark puede instalarse desde el gestor de paquetes de la distribución.
+
+</p>
+
+<pre>
+
+sudo apt install wireshark
+
+</pre>
+
+<p>
+
+Luego se puede ejecutar desde la interfaz gráfica o desde la terminal.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Captura de paquetes</h2>
+
+<p>
+
+Para comenzar una captura se debe seleccionar una interfaz de red.
+
+</p>
+
+<p>
+
+Wireshark mostrará todos los paquetes capturados en tiempo real.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Filtros de captura</h2>
+
+<p>
+
+Wireshark permite filtrar tráfico para facilitar el análisis.
+
+</p>
+
+<pre>
+
+ip.addr == 192.168.1.10
+tcp.port == 80
+icmp
+
+</pre>
+
+<p>
+
+Estos filtros permiten mostrar solo paquetes específicos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Información de los paquetes</h2>
+
+<p>
+
+Cada paquete capturado muestra información detallada:
+
+</p>
+
+<ul>
+
+<li>Dirección IP origen</li>
+<li>Dirección IP destino</li>
+<li>Puerto origen</li>
+<li>Puerto destino</li>
+<li>Protocolo utilizado</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Protocolos que puede analizar</h2>
+
+<ul>
+
+<li>TCP</li>
+<li>UDP</li>
+<li>HTTP</li>
+<li>DNS</li>
+<li>ICMP</li>
+<li>ARP</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Interfaz gráfica fácil de usar</li>
+<li>Análisis detallado de paquetes</li>
+<li>Soporte para cientos de protocolos</li>
+<li>Herramienta muy utilizada en redes y seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Puede generar grandes cantidades de datos</li>
+<li>Requiere conocimientos para interpretar paquetes</li>
+<li>No captura tráfico de redes cifradas fácilmente</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Utilizar filtros para analizar tráfico específico</li>
+<li>Guardar capturas para análisis posterior</li>
+<li>Usar Wireshark junto con herramientas como tcpdump</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Análisis de Tráfico</p>
+
+</footer>
+
+</body>
+
+</html>

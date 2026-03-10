@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configuración de Equipos Huawei</title>
+<link rel="stylesheet" href="../style/styleHW.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Configuración de Equipos Huawei</h1>
+<p>Guía básica para administrar routers y switches Huawei</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es VRP?</h2>
+
+<p>
+
+Los equipos Huawei utilizan un sistema operativo llamado <b>VRP (Versatile Routing Platform)</b>.
+Este sistema permite administrar routers, switches y otros dispositivos de red mediante una interfaz de línea de comandos (CLI).
+
+</p>
+
+<p>
+
+La configuración se realiza normalmente mediante consola, Telnet o SSH.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Modos de configuración</h2>
+
+<p>La CLI de Huawei tiene diferentes modos:</p>
+
+<ul>
+
+<li><b>User View</b> → modo básico</li>
+<li><b>System View</b> → modo de configuración</li>
+<li><b>Interface View</b> → configuración de interfaces</li>
+
+</ul>
+
+<pre>
+
+<Huawei> system-view
+[Huawei]
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar nombre del equipo</h2>
+
+<pre>
+
+[Huawei] sysname Huawei1
+
+</pre>
+
+<p>Esto cambia el nombre del dispositivo.</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar la hora</h2>
+
+<pre>
+
+< Huawei> clock timezone BSAS minus 03:00:00
+< Huawei> clock datetime [HH:MM:SS AÑO-MES-DIA]
+
+</pre>
+
+<p>
+
+Esto configura la hora del switch.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>Configurar usuario local</h2>
+
+<pre>
+
+<Huawei> system-view
+[Huawei] aaa
+[Huawei-aaa] local-user Usuario password irreversible-cipher Contraseña
+[Huawei-aaa] local-user Usuario service-type http
+[Huawei-aaa] local-user Usuario privilege level 3
+
+</pre>
+
+<p>
+
+Esto configura un usuario llamado "Usuario" le asigna la contraseña "Contraseña" (la misma debera ser cambiada la primera vez que entras), permite el acceso web y asigna los privilegios mas alto para que pueda administrar el switch.
+
+</p>
+
+</div>
+
+<div class="card">
+
+    <h2>Configurar interfaz Web</h2>
+
+    <pre>
+
+        <Huawei> system-view
+        [Huawei] web-manager enable port [Puerto]
+        [Huawei] web-manager http forward enable
+        [Huawei] web-manager server-source all-interface
+    
+    </pre>
+
+    <p>
+        Esto habilita la interfaz web para poder acceder desde un navegador y habilita el acceso a la misma desde cualquier puerto del switch.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Acceder por la web</h2>
+
+    <p>
+        Para poder acceder al switch debemos conectar una computadora a cualquier puerto del Switch, asignarle a la misma una ip del rango 192.168.1.1 - 192.168.1.250, y ingresar en el navegador la ip https://192.168.1.253/
+    </p>
+    <p>Esta ip siempre se encuentra mencionada en la etiqueta pegada en el Switch junto a la informacion del mismo, en caso de que no se encuentre deberemos asignarle una ip nosotros antes de acceder a la web.</p>
+
+</div>
+
+<div class="card">
+
+    <h2>Crear VLAN</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] vlan 1
+        [Huawei] description Management
+        [Huawei] name Management
+    </pre>
+
+    <p>
+        Esto crea una vlan con el numero 1 y le asigna un nombre de management.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Configurar IP de acceso Web</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface Vlanif 1
+        [Huawei-Vlanif1] ip address 192.168.1.100 255.255.255.0
+        [Huawei-Vlanif1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura la ip 192.168.1.100 para la VLAN 1 con el fin de poder acceder desde la web con dicha ip, siempre que el puerto a donde conectamos la computadora se encuentre en la misma VLAN y tiene asignada una ip del mismo rango que el Switch.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Configurar Puerto en Access</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface GE 1/0/1
+        [Huawei-GE1/0/1] port link-type access
+        [Huawei-GE1/0/1] q
+        [Huawei] vlan 1
+        [Huawei-vlan1] port GE 1/0/1
+        [Huawei-vlan1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura un puerto en access y le asigna la VLAN 1 al dicho puerto, al terminar de configurarlo se guarda la configuracion del Switch.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Configurar puerto Trunk</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface GE 1/0/1 
+        [Huawei-GE1/0/1] port link-type trunk
+        [Huawei-GE1/0/1] port trunk allow-pass vlan 1 2 3 4 5 6
+        [Huawei-GE1/0/1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura el puerto en trunk y le pasa todas las VLANs que se mencionan (1, 2, 3, 4, 5), tambien podemos indicarle "all" para que pase todas las VLANs (1 - 4095).
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Configurar LAG</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface Eth-Trunk 1
+        [Huawei-Eth-Trunk1] mode manual load-balance 
+        [Huawei-Eth-Trunk1] port link-type trunk
+        [Huawei-Eth-Trunk1] port trunk allow-pass vlan 1 2 3 4 5
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/1
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/2
+        [Huawei-Eth-Trunk1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura un LAG de dos puertos (1 y 2) en load balance, es decir que asigna conversaciones o flujos completos a un enlace físico específico dentro del LAG. Es decir, llega el trafico al puerto, se aplica el algoritmo de hash y seleccionar un purto fisico del LAG para enviar el paquete. A este se le asignaron las VLANs 1 2 3 4 5 y guarda la configuracion realizada.
+    </p>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface Eth-Trunk 1
+        [Huawei-Eth-Trunk1] mode lacp-static
+        [Huawei-Eth-Trunk1] port link-type trunk
+        [Huawei-Eth-Trunk1] port trunk allow-pass vlan 1 2 3 4 5
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/1
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/2
+        [Huawei-Eth-Trunk1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura un LAG de dos puertos (1 y 2) en LACP, es decir que crea el LAG de forma segura y automatica, verifica que todos los puertos del grupo se esten comunicando a cada segundo y reacciona de forma instantanea cuando uno de ellos falla para enviar los paquetes por alguno de los restantes. A este se le asignan las VLANs 1 2 3 4 5 y guarda la configuracion realizada.
+    </p>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface Eth-Trunk 1
+        [Huawei-Eth-Trunk1] port link-type access
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/1
+        [Huawei-Eth-Trunk1] trunkport GE 1/0/2
+        [Huawei-Eth-Trunk1] port default vlan 1
+        [Huawei-Eth-Trunk1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto configura un LAG de dos puertos (1 y 2) en access, es decir que envia y recibe trafico sin etiquetar (untagged), esta diseñado para conectar dispositivos finales que no entienden de VLANs, como las PC, impresoras, etc. Con la VLAN 1 unicamente y guarda la configuracion realizada.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Mostrar VLANs y los puertos que tiene asignada cada VLAN</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] display vlan 
+    </pre>
+
+    <p>
+        Esto muestra todas las VLANs que tiene creado el switch, los puertos y los LAGs que posee cada VLAN.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <h2>Ver alertas</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] display alarm active verborse 
+    </pre>
+
+    <p>
+        Esto muestra todos los logs de alertas que tiene el Switch. 
+    </p>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] display alarm history verborse 
+    </pre>
+
+    <p>
+        Esto muestra todos logs de alertas que tuvo el Switch.
+    </p>
+
+</div>
+
+<div class="card">
+
+<h2>Ver la configuración del equipo</h2>
+
+<pre>
+
+display current-configuration
+
+</pre>
+
+<p>
+
+Este comando muestra toda la configuración actual del dispositivo.
+
+</p>
+
+</div>
+
+<div class="card">
+
+    <h2>Apagar alerta flapping a un puerto</h2>
+
+    <pre>
+        <Huawei> system-view
+        [Huawei] interface GE 1/0/1
+        [Huawei-GE1/0/1] stp edged-port enable
+        [Huawei-GE1/0/1] q
+        [Huawei] q
+        < Huawei> save
+        The current configuration will be written to the device.
+        Are you sure to continue? [Y/N] y
+    </pre>
+
+    <p>
+        Esto permite que el alerta y bloqueo por Flapping se desactive en dicho puerto. Esta configuración se realiza unicamente cuando el cable de dicho puerto va conectado hacia una pc o un dispositivo final que no entiende de VLAN, dado que si se conecta a otro dispositivo se puede generar un LOOP de red y tirar toda la Red completa. Esto debido a que el Switch bloque estos puertos cuando indican Flapping preveniendo que se trate de un loop en la red, al desactivarlo el puerto deja de bloquearlo por esta razon. 
+    </p>
+
+</div>
+
+<div class="card">
+
+<h2>Guardar configuración</h2>
+
+<pre>
+
+save
+
+</pre>
+
+<p>
+
+Guarda la configuración en la memoria del equipo para que no se pierda al reiniciar.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comandos útiles</h2>
+
+<ul>
+
+<li>display ip interface brief</li>
+<li>display version</li>
+<li>display ip routing-table</li>
+<li>display vlan</li>
+<li>display mac-address</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de la configuración CLI</h2>
+
+<ul>
+
+<li>Mayor control del dispositivo</li>
+<li>Configuración precisa</li>
+<li>Automatización mediante scripts</li>
+<li>Administración remota mediante SSH</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Guardar siempre la configuración</li>
+<li>Usar SSH en lugar de Telnet</li>
+<li>Documentar cambios en la red</li>
+<li>Probar configuraciones en laboratorio</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Huawei VRP</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comando Netstat</title>
+<link rel="stylesheet" href="../style/styleNetstat.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Netstat</h1>
+<p>Herramienta para analizar conexiones de red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Netstat?</h2>
+
+<p>
+
+El comando <b>netstat</b> (Network Statistics) es una herramienta utilizada para mostrar información sobre conexiones de red activas, puertos abiertos y estadísticas de red.
+
+</p>
+
+<p>
+
+Es una herramienta fundamental para diagnosticar problemas de red y verificar qué servicios están utilizando la red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Ver conexiones de red activas</li>
+<li>Identificar puertos abiertos</li>
+<li>Detectar servicios que utilizan la red</li>
+<li>Analizar estadísticas de red</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Netstat en Windows</h2>
+
+<p>
+
+En sistemas Windows el comando netstat se ejecuta desde el símbolo del sistema (CMD).
+
+</p>
+
+<pre>
+
+netstat
+
+</pre>
+
+<p>
+
+Este comando mostrará todas las conexiones de red activas del equipo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Windows</h2>
+
+<pre>
+
+netstat -a     → mostrar todas las conexiones y puertos
+netstat -n     → mostrar direcciones en formato numérico
+netstat -o     → mostrar ID del proceso
+netstat -b     → mostrar el programa que usa la conexión
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de salida en Windows</h2>
+
+<pre>
+
+Proto  Local Address      Foreign Address      State
+TCP    192.168.1.10:80    192.168.1.50:50000   ESTABLISHED
+TCP    192.168.1.10:443   192.168.1.60:51000   ESTABLISHED
+
+</pre>
+
+<p>
+
+Esto muestra las conexiones activas entre el equipo local y otros dispositivos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Netstat en Linux</h2>
+
+<p>
+
+En Linux el comando netstat también permite visualizar conexiones de red, puertos y estadísticas.
+
+</p>
+
+<pre>
+
+netstat
+
+</pre>
+
+<p>
+
+Puede ser necesario instalar el paquete <b>net-tools</b> en algunas distribuciones.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Opciones comunes en Linux</h2>
+
+<pre>
+
+netstat -t     → conexiones TCP
+netstat -u     → conexiones UDP
+netstat -l     → puertos en escucha
+netstat -n     → mostrar direcciones numéricas
+netstat -p     → mostrar procesos asociados
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de salida en Linux</h2>
+
+<pre>
+
+Proto Recv-Q Send-Q Local Address   Foreign Address   State
+tcp   0      0      192.168.1.20:22  192.168.1.50:52000 ESTABLISHED
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Herramientas modernas en Linux</h2>
+
+<p>
+
+En sistemas Linux modernos el comando <b>ss</b> reemplaza a netstat.
+
+</p>
+
+<pre>
+
+ss -t
+ss -l
+ss -tuln
+
+</pre>
+
+<p>
+
+La herramienta ss es más rápida y eficiente que netstat.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permite ver conexiones de red activas</li>
+<li>Ayuda a detectar puertos abiertos</li>
+<li>Facilita el diagnóstico de problemas de red</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>No muestra todo el tráfico de red</li>
+<li>Requiere otras herramientas para análisis profundo</li>
+<li>Puede mostrar mucha información en redes grandes</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Verificar puertos abiertos regularmente</li>
+<li>Analizar conexiones sospechosas</li>
+<li>Combinar netstat con herramientas como ping y traceroute</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Herramientas de Diagnóstico</p>
+
+</footer>
+
+</body>
+
+</html>

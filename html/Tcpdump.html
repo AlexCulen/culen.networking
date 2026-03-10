@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>tcpdump</title>
+<link rel="stylesheet" href="../style/styleTcpdump.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>tcpdump</h1>
+<p>Herramienta para capturar y analizar tráfico de red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es tcpdump?</h2>
+
+<p>
+
+<b>tcpdump</b> es una herramienta de línea de comandos utilizada para capturar y analizar paquetes de red que pasan por una interfaz de red.
+
+</p>
+
+<p>
+
+Permite observar el tráfico de red en tiempo real y es ampliamente utilizada por administradores de redes para diagnóstico y análisis de seguridad.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Analizar tráfico de red</li>
+<li>Diagnosticar problemas de conectividad</li>
+<li>Detectar ataques o actividad sospechosa</li>
+<li>Monitorear comunicaciones entre dispositivos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>tcpdump en Linux</h2>
+
+<p>
+
+En sistemas Linux tcpdump se ejecuta desde la terminal.
+
+</p>
+
+<pre>
+
+tcpdump
+
+</pre>
+
+<p>
+
+Este comando comienza a capturar paquetes de red en la interfaz predeterminada.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Capturar tráfico en una interfaz específica</h2>
+
+<pre>
+
+tcpdump -i eth0
+
+</pre>
+
+<p>
+
+Este comando captura tráfico de la interfaz de red especificada.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Capturar paquetes de un host específico</h2>
+
+<pre>
+
+tcpdump host 192.168.1.10
+
+</pre>
+
+<p>
+
+Permite ver únicamente el tráfico relacionado con ese dispositivo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Filtrar por puerto</h2>
+
+<pre>
+
+tcpdump port 80
+
+</pre>
+
+<p>
+
+Este comando muestra tráfico relacionado con el puerto 80 (HTTP).
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Guardar captura en un archivo</h2>
+
+<pre>
+
+tcpdump -w captura.pcap
+
+</pre>
+
+<p>
+
+Este comando guarda los paquetes capturados en un archivo que puede analizarse posteriormente con herramientas como Wireshark.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>tcpdump en Windows</h2>
+
+<p>
+
+En sistemas Windows tcpdump no está disponible de forma nativa.
+
+</p>
+
+<p>
+
+Las herramientas equivalentes más utilizadas son:
+
+</p>
+
+<ul>
+
+<li>WinDump</li>
+<li>Wireshark</li>
+
+</ul>
+
+<p>
+
+WinDump es una versión de tcpdump adaptada para Windows.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo con WinDump</h2>
+
+<pre>
+
+windump -i 1
+
+</pre>
+
+<p>
+
+Este comando captura paquetes de la interfaz de red indicada.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de salida</h2>
+
+<pre>
+
+IP 192.168.1.10 > 8.8.8.8: ICMP echo request
+IP 8.8.8.8 > 192.168.1.10: ICMP echo reply
+
+</pre>
+
+<p>
+
+Esto muestra los paquetes enviados y recibidos entre los dispositivos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permite analizar tráfico en tiempo real</li>
+<li>Muy útil para diagnóstico de red</li>
+<li>Soporta filtros avanzados</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>Requiere conocimientos técnicos para interpretar resultados</li>
+<li>Puede generar grandes cantidades de datos</li>
+<li>No tiene interfaz gráfica</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Usar filtros para limitar la captura</li>
+<li>Guardar capturas para análisis posterior</li>
+<li>Combinar con herramientas como Wireshark</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Análisis de Tráfico</p>
+
+</footer>
+
+</body>
+
+</html>

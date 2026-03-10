@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Windows para Administración de Redes</title>
+<link rel="stylesheet" href="../style/styleWindows.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Windows para Administración de Redes</h1>
+<p>Conceptos que todo administrador de red debe conocer</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Windows en redes?</h2>
+
+<p>
+
+Windows es uno de los sistemas operativos más utilizados en entornos empresariales.  
+Microsoft ofrece versiones de servidor como **Windows Server**, diseñadas específicamente para administrar redes, usuarios y servicios.
+
+</p>
+
+<p>
+
+Un administrador de redes debe conocer cómo configurar, administrar y mantener sistemas Windows dentro de una infraestructura de red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Por qué se usa Windows en redes?</h2>
+
+<ul>
+
+<li>Integración sencilla con equipos de usuario</li>
+<li>Administración centralizada</li>
+<li>Amplio soporte empresarial</li>
+<li>Interfaz gráfica fácil de usar</li>
+<li>Gran cantidad de herramientas administrativas</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Versiones importantes de Windows Server</h2>
+
+<ul>
+
+<li>Windows Server 2016</li>
+<li>Windows Server 2019</li>
+<li>Windows Server 2022</li>
+
+</ul>
+
+<p>
+
+Estas versiones incluyen herramientas avanzadas para administrar redes y servicios.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Servicios de red en Windows Server</h2>
+
+<p>
+
+Windows Server puede funcionar como servidor para múltiples servicios de red.
+
+</p>
+
+<ul>
+
+<li>Active Directory</li>
+<li>Servidor DNS</li>
+<li>Servidor DHCP</li>
+<li>Servidor de archivos</li>
+<li>Servidor de impresión</li>
+<li>Servidor VPN</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Active Directory</h2>
+
+<p>
+
+Active Directory es el sistema de directorio utilizado por Windows para administrar usuarios, computadoras y recursos dentro de una red.
+
+</p>
+
+<p>
+
+Permite centralizar la administración y aplicar políticas de seguridad.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comandos de red en Windows</h2>
+
+<pre>
+
+ipconfig        → mostrar configuración de red
+ipconfig /all   → información completa de red
+ping            → probar conectividad
+tracert         → ver ruta de paquetes
+nslookup        → consultar DNS
+netstat         → ver conexiones activas
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configuración de dirección IP</h2>
+
+<p>
+
+La configuración de red puede realizarse desde el panel de control o utilizando comandos.
+
+</p>
+
+<pre>
+
+netsh interface ip show config
+
+</pre>
+
+<p>
+
+Este comando muestra la configuración actual de las interfaces de red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Administración de usuarios</h2>
+
+<p>
+
+Windows permite administrar usuarios locales o usuarios de dominio.
+
+</p>
+
+<pre>
+
+net user
+net user usuario contraseña /add
+
+</pre>
+
+<p>
+
+Estos comandos permiten crear y administrar usuarios desde la consola.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Firewall de Windows</h2>
+
+<p>
+
+Windows incluye un firewall integrado que permite controlar el tráfico de red.
+
+</p>
+
+<pre>
+
+netsh advfirewall show allprofiles
+
+</pre>
+
+<p>
+
+Con esta herramienta se pueden crear reglas de seguridad para proteger los sistemas.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Herramientas administrativas</h2>
+
+<ul>
+
+<li>Administrador del servidor</li>
+<li>Administrador de dispositivos</li>
+<li>Administrador de tareas</li>
+<li>Visor de eventos</li>
+<li>Administrador de discos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Mantener el sistema actualizado</li>
+<li>Utilizar contraseñas seguras</li>
+<li>Administrar usuarios mediante Active Directory</li>
+<li>Monitorear eventos del sistema</li>
+<li>Realizar copias de seguridad periódicas</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Windows</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Linux para Administración de Redes</title>
+<link rel="stylesheet" href="../style/styleLinux.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Linux para Administración de Redes</h1>
+<p>Conceptos básicos que todo administrador de red debe conocer</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Linux?</h2>
+
+<p>
+
+Linux es un sistema operativo de código abierto ampliamente utilizado en servidores, redes y sistemas de infraestructura.
+
+</p>
+
+<p>
+
+Muchos servicios de red importantes como servidores web, DNS, DHCP y firewalls funcionan sobre sistemas Linux.
+
+</p>
+
+<p>
+
+Por esta razón, conocer Linux es fundamental para cualquier administrador de redes.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Por qué usar Linux en redes?</h2>
+
+<ul>
+
+<li>Alta estabilidad</li>
+<li>Gran seguridad</li>
+<li>Amplio soporte para servicios de red</li>
+<li>Software libre y de código abierto</li>
+<li>Gran capacidad de automatización</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Estructura del sistema de archivos</h2>
+
+<p>
+
+Linux organiza los archivos en una estructura jerárquica.
+
+</p>
+
+<pre>
+
+/           → directorio raíz
+/etc        → archivos de configuración
+/home       → directorios de usuarios
+/var        → logs y datos del sistema
+/usr        → programas instalados
+/bin        → comandos básicos del sistema
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comandos básicos de Linux</h2>
+
+<pre>
+
+ls        → listar archivos
+cd        → cambiar de directorio
+pwd       → mostrar directorio actual
+cp        → copiar archivos
+mv        → mover archivos
+rm        → eliminar archivos
+mkdir     → crear directorios
+clear     → limpiar pantalla
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Gestión de red en Linux</h2>
+
+<p>
+
+Linux incluye múltiples herramientas para configurar y administrar redes.
+
+</p>
+
+<pre>
+
+ip a              → mostrar interfaces de red
+ip route          → mostrar rutas
+ping              → probar conectividad
+traceroute        → ver ruta de paquetes
+netstat           → mostrar conexiones
+ss                → ver sockets de red
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar dirección IP</h2>
+
+<pre>
+
+ip addr add 192.168.1.10/24 dev eth0
+
+</pre>
+
+<p>
+
+Este comando asigna una dirección IP a una interfaz de red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Servicios de red comunes en Linux</h2>
+
+<ul>
+
+<li>Servidor Web (Apache / Nginx)</li>
+<li>Servidor DNS</li>
+<li>Servidor DHCP</li>
+<li>Servidor VPN</li>
+<li>Firewall</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Administración de servicios</h2>
+
+<pre>
+
+systemctl start servicio
+systemctl stop servicio
+systemctl restart servicio
+systemctl status servicio
+
+</pre>
+
+<p>
+
+Estos comandos permiten administrar servicios en sistemas Linux modernos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Firewall en Linux</h2>
+
+<p>
+
+Linux incluye herramientas para controlar el tráfico de red mediante firewall.
+
+</p>
+
+<pre>
+
+iptables
+ufw
+firewalld
+
+</pre>
+
+<p>
+
+Estas herramientas permiten crear reglas para permitir o bloquear tráfico.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Monitoreo de red</h2>
+
+<pre>
+
+top        → ver procesos activos
+htop       → monitor avanzado de procesos
+iftop      → ver tráfico de red
+nload      → monitorear ancho de banda
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Mantener el sistema actualizado</li>
+<li>Usar autenticación segura</li>
+<li>Monitorear logs del sistema</li>
+<li>Limitar accesos administrativos</li>
+<li>Automatizar tareas con scripts</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Linux</p>
+
+</footer>
+
+</body>
+
+</html>

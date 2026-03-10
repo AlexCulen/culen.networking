@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rutas Estáticas - Redes</title>
+<link rel="stylesheet" href="../style/styleRutas.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Rutas Estáticas</h1>
+<p>Conceptos esenciales de enrutamiento en redes</p>
+
+</header>
+
+<nav>
+
+<a href="#quees">Qué es</a>
+<a href="#funcion">Para qué sirve</a>
+<a href="#implementacion">Implementación</a>
+<a href="#ventajas">Ventajas</a>
+<a href="#desventajas">Desventajas</a>
+<a href="#ejemplo">Ejemplo</a>
+
+</nav>
+
+<section id="quees">
+
+<div class="card">
+
+<h2>¿Qué es una Ruta Estática?</h2>
+
+<p>
+Una ruta estática es una ruta configurada manualmente por el administrador de red en un router.
+</p>
+
+<p>
+Le indica al router por qué camino debe enviar los paquetes para llegar a una red específica.
+</p>
+
+<p>
+A diferencia de los protocolos de enrutamiento dinámico, las rutas estáticas no se actualizan automáticamente.
+</p>
+
+</div>
+
+</section>
+
+<section id="funcion">
+
+<div class="card">
+
+<h2>¿Para qué sirven las rutas estáticas?</h2>
+
+<ul>
+
+<li>Conectar diferentes redes entre sí</li>
+<li>Controlar exactamente por dónde viajan los paquetes</li>
+<li>Reducir el uso de recursos del router</li>
+<li>Crear rutas de respaldo</li>
+<li>Administrar redes pequeñas</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="implementacion">
+
+<div class="card">
+
+<h2>¿Cómo se implementan?</h2>
+
+<p>
+Las rutas estáticas se configuran manualmente en los routers.
+</p>
+
+<p>
+Ejemplo de configuración en un router:
+</p>
+
+<pre>
+ip route 192.168.2.0 255.255.255.0 192.168.1.1
+</pre>
+
+<p>
+Esto significa que para llegar a la red <b>192.168.2.0</b>, el router debe enviar los paquetes al siguiente salto <b>192.168.1.1</b>.
+</p>
+
+</div>
+
+</section>
+
+<section id="ventajas">
+
+<div class="card">
+
+<h2>Ventajas de las rutas estáticas</h2>
+
+<ul>
+
+<li>Mayor control sobre el tráfico de red</li>
+<li>No consumen recursos del router</li>
+<li>Mayor seguridad</li>
+<li>Configuración simple en redes pequeñas</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="desventajas">
+
+<div class="card">
+
+<h2>Desventajas de las rutas estáticas</h2>
+
+<ul>
+
+<li>No se actualizan automáticamente</li>
+<li>Requieren configuración manual</li>
+<li>No son prácticas en redes grandes</li>
+<li>Pueden generar errores si se configuran incorrectamente</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<section id="ejemplo">
+
+<div class="card">
+
+<h2>Ejemplo de uso</h2>
+
+<table>
+
+<tr>
+<th>Red Destino</th>
+<th>Máscara</th>
+<th>Siguiente Salto</th>
+</tr>
+
+<tr>
+<td>192.168.2.0</td>
+<td>255.255.255.0</td>
+<td>192.168.1.1</td>
+</tr>
+
+<tr>
+<td>10.0.0.0</td>
+<td>255.0.0.0</td>
+<td>192.168.1.2</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Redes - Enrutamiento</p>
+
+</footer>
+
+</body>
+
+</html>

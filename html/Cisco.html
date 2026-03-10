@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Configuración de Equipos Cisco</title>
+<link rel="stylesheet" href="../style/styleCisco.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Configuración de Equipos Cisco</h1>
+<p>Guía básica para administrar routers y switches Cisco</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Cisco IOS?</h2>
+
+<p>
+
+Los equipos Cisco utilizan un sistema operativo llamado <b>Cisco IOS (Internetwork Operating System)</b>.
+Este sistema permite administrar routers, switches y dispositivos de red mediante una interfaz de línea de comandos (CLI).
+
+</p>
+
+<p>
+
+La configuración se realiza normalmente mediante consola, Telnet o SSH.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Modos de configuración</h2>
+
+<p>La CLI de Cisco tiene diferentes modos:</p>
+
+<ul>
+
+<li><b>User EXEC</b> → modo básico</li>
+<li><b>Privileged EXEC</b> → modo administrador</li>
+<li><b>Global Configuration</b> → modo de configuración</li>
+<li><b>Interface Configuration</b> → configuración de interfaces</li>
+
+</ul>
+
+<pre>
+
+Switch> enable
+Switch# configure terminal
+Switch(config)#
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar nombre del equipo</h2>
+
+<pre>
+
+Router(config)# hostname Cisco1
+
+</pre>
+
+<p>Esto cambia el nombre del dispositivo.</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar la hora</h2>
+
+<pre>
+
+Cisco(config)# clock timezone ART -3
+Cisco# clock set HH:MM:SS DIA MES AÑO
+
+</pre>
+
+<p>
+
+Esto configura la zona horaria y la fecha del dispositivo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Crear usuario local</h2>
+
+<pre>
+
+Cisco(config)# username admin privilege 15 secret Contraseña
+
+</pre>
+
+<p>
+
+Esto crea un usuario administrador con privilegios completos.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar acceso SSH</h2>
+
+<pre>
+
+Cisco(config)# ip domain-name red.local
+Cisco(config)# crypto key generate rsa
+Cisco(config)# line vty 0 4
+Cisco(config-line)# login local
+Cisco(config-line)# transport input ssh
+
+</pre>
+
+<p>
+
+Esto permite administrar el equipo de forma remota mediante SSH.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar interfaz</h2>
+
+<pre>
+
+Cisco(config)# interface GigabitEthernet0/1
+Cisco(config-if)# ip address 192.168.1.1 255.255.255.0
+Cisco(config-if)# no shutdown
+
+</pre>
+
+<p>
+
+Esto configura una dirección IP en una interfaz.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Crear VLAN</h2>
+
+<pre>
+
+Cisco(config)# vlan 10
+Cisco(config-vlan)# name Management
+
+</pre>
+
+<p>
+
+Esto crea una VLAN y le asigna un nombre.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar puerto Access</h2>
+
+<pre>
+
+Cisco(config)# interface GigabitEthernet0/1
+Cisco(config-if)# switchport mode access
+Cisco(config-if)# switchport access vlan 10
+
+</pre>
+
+<p>
+
+Esto configura un puerto para una sola VLAN.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar puerto Trunk</h2>
+
+<pre>
+
+Cisco(config)# interface GigabitEthernet0/1
+Cisco(config-if)# switchport mode trunk
+Cisco(config-if)# switchport trunk allowed vlan 10,20,30
+
+</pre>
+
+<p>
+
+Esto permite que el puerto transporte múltiples VLANs.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Configurar EtherChannel (LAG)</h2>
+
+<pre>
+
+Cisco(config)# interface range g0/1 - 2
+Cisco(config-if-range)# channel-group 1 mode active
+
+Cisco(config)# interface port-channel 1
+Cisco(config-if)# switchport mode trunk
+
+</pre>
+
+<p>
+
+Esto crea un LAG utilizando LACP para agregar múltiples enlaces.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ver la configuración del equipo</h2>
+
+<pre>
+
+show running-config
+
+</pre>
+
+<p>
+
+Este comando muestra toda la configuración actual del dispositivo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ver VLANs</h2>
+
+<pre>
+
+show vlan brief
+
+</pre>
+
+<p>
+
+Esto muestra todas las VLANs configuradas en el switch.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ver tabla de rutas</h2>
+
+<pre>
+
+show ip route
+
+</pre>
+
+<p>
+
+Muestra todas las rutas conocidas por el router.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Guardar configuración</h2>
+
+<pre>
+
+copy running-config startup-config
+
+</pre>
+
+<p>
+
+Guarda la configuración actual para que no se pierda al reiniciar.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Comandos útiles</h2>
+
+<ul>
+
+<li>show ip interface brief</li>
+<li>show version</li>
+<li>show mac address-table</li>
+<li>show vlan brief</li>
+<li>show running-config</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Guardar siempre la configuración</li>
+<li>Usar SSH en lugar de Telnet</li>
+<li>Documentar cambios en la red</li>
+<li>Probar configuraciones en laboratorio</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Cisco IOS</p>
+
+</footer>
+
+</body>
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DHCP - Dynamic Host Configuration Protocol</title>
+<link rel="stylesheet" href="../style/styleDHCP.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>DHCP (Dynamic Host Configuration Protocol)</h1>
+<p>Asignación automática de direcciones IP en redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es DHCP?</h2>
+
+<p>
+
+DHCP (Dynamic Host Configuration Protocol) es un protocolo de red que permite asignar automáticamente direcciones IP y otros parámetros de red a los dispositivos que se conectan a una red.
+
+</p>
+
+<p>
+
+Gracias a DHCP, los administradores de red no necesitan configurar manualmente cada dispositivo.
+
+</p>
+
+<p>
+
+Cuando un dispositivo se conecta a la red, el servidor DHCP le asigna automáticamente una dirección IP disponible.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve DHCP?</h2>
+
+<ul>
+
+<li>Asignar direcciones IP automáticamente</li>
+<li>Configurar parámetros de red</li>
+<li>Evitar conflictos de direcciones IP</li>
+<li>Facilitar la administración de redes</li>
+<li>Reducir errores de configuración manual</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Parámetros que entrega DHCP</h2>
+
+<p>
+
+Además de la dirección IP, el servidor DHCP puede entregar otros parámetros importantes de red.
+
+</p>
+
+<ul>
+
+<li>Dirección IP</li>
+<li>Máscara de subred</li>
+<li>Gateway predeterminado</li>
+<li>Servidor DNS</li>
+<li>Tiempo de concesión (lease time)</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona DHCP</h2>
+
+<p>
+
+El funcionamiento de DHCP se basa en un proceso de cuatro pasos conocido como DORA.
+
+</p>
+
+<ul>
+
+<li>Discover</li>
+<li>Offer</li>
+<li>Request</li>
+<li>Acknowledge</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Proceso DORA</h2>
+
+<pre>
+
+1. DHCP Discover
+El cliente busca servidores DHCP en la red.
+
+2. DHCP Offer
+El servidor ofrece una dirección IP disponible.
+
+3. DHCP Request
+El cliente solicita la dirección IP ofrecida.
+
+4. DHCP Acknowledge
+El servidor confirma la asignación.
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de funcionamiento</h2>
+
+<pre>
+
+Cliente
+   |
+   | DHCP Discover
+   |
+Servidor DHCP
+   |
+   | DHCP Offer (192.168.1.20)
+   |
+Cliente
+   |
+   | DHCP Request
+   |
+Servidor DHCP
+   |
+   | DHCP Ack
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Componentes de DHCP</h2>
+
+<ul>
+
+<li><b>Cliente DHCP</b> → dispositivo que solicita una dirección IP.</li>
+
+<li><b>Servidor DHCP</b> → equipo que asigna direcciones IP.</li>
+
+<li><b>Pool DHCP</b> → rango de direcciones IP disponibles.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de Pool DHCP</h2>
+
+<pre>
+
+Rango de direcciones:
+
+192.168.1.100
+hasta
+192.168.1.200
+
+Gateway: 192.168.1.1
+DNS: 8.8.8.8
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de DHCP</h2>
+
+<ul>
+
+<li>Automatiza la configuración de red</li>
+<li>Reduce errores humanos</li>
+<li>Facilita la administración de dispositivos</li>
+<li>Permite reutilizar direcciones IP</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de DHCP</h2>
+
+<ul>
+
+<li>Dependencia del servidor DHCP</li>
+<li>Riesgo de ataques DHCP Spoofing</li>
+<li>Requiere mecanismos de seguridad adicionales</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Definir correctamente los rangos de IP</li>
+<li>Reservar direcciones para servidores importantes</li>
+<li>Implementar DHCP Snooping para seguridad</li>
+<li>Monitorear las asignaciones DHCP</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Servicios de Red</p>
+
+</footer>
+
+</body>
+
+</html>

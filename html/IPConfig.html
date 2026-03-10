@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ipconfig e ifconfig</title>
+<link rel="stylesheet" href="../style/styleIpconfig.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>ipconfig / ifconfig</h1>
+<p>Herramientas para visualizar y configurar interfaces de red</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué son ipconfig e ifconfig?</h2>
+
+<p>
+
+Los comandos <b>ipconfig</b> y <b>ifconfig</b> son herramientas utilizadas para visualizar y administrar la configuración de red de un equipo.
+
+</p>
+
+<p>
+
+Permiten ver información sobre direcciones IP, interfaces de red, puertas de enlace y servidores DNS.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirven?</h2>
+
+<ul>
+
+<li>Ver la configuración de red del equipo</li>
+<li>Diagnosticar problemas de conectividad</li>
+<li>Renovar direcciones IP</li>
+<li>Configurar interfaces de red</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>ipconfig en Windows</h2>
+
+<p>
+
+En sistemas Windows el comando utilizado para ver la configuración de red es <b>ipconfig</b>.
+
+</p>
+
+<pre>
+
+ipconfig
+
+</pre>
+
+<p>
+
+Este comando muestra la dirección IP, máscara de subred y puerta de enlace del equipo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Información completa en Windows</h2>
+
+<pre>
+
+ipconfig /all
+
+</pre>
+
+<p>
+
+Este comando muestra información detallada de todas las interfaces de red.
+
+</p>
+
+<ul>
+
+<li>Dirección IP</li>
+<li>Dirección MAC</li>
+<li>Servidor DHCP</li>
+<li>Servidor DNS</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Otros comandos útiles en Windows</h2>
+
+<pre>
+
+ipconfig /release   → liberar dirección IP
+ipconfig /renew     → renovar dirección IP
+ipconfig /flushdns  → limpiar caché DNS
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>ifconfig en Linux</h2>
+
+<p>
+
+En sistemas Linux el comando tradicional para administrar interfaces de red es <b>ifconfig</b>.
+
+</p>
+
+<pre>
+
+ifconfig
+
+</pre>
+
+<p>
+
+Este comando muestra la configuración de todas las interfaces de red del sistema.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de salida en Linux</h2>
+
+<pre>
+
+eth0: flags=4163<UP,BROADCAST,RUNNING>
+inet 192.168.1.20
+netmask 255.255.255.0
+broadcast 192.168.1.255
+
+</pre>
+
+<p>
+
+Aquí se puede ver la dirección IP, máscara de red y estado de la interfaz.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Activar o desactivar interfaces</h2>
+
+<pre>
+
+ifconfig eth0 up
+ifconfig eth0 down
+
+</pre>
+
+<p>
+
+Estos comandos permiten habilitar o deshabilitar interfaces de red.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Herramienta moderna en Linux</h2>
+
+<p>
+
+Actualmente en muchas distribuciones Linux el comando <b>ip</b> reemplaza a ifconfig.
+
+</p>
+
+<pre>
+
+ip addr
+ip link
+ip route
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas</h2>
+
+<ul>
+
+<li>Permiten ver rápidamente la configuración de red</li>
+<li>Son herramientas básicas de diagnóstico</li>
+<li>Están disponibles en la mayoría de sistemas operativos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>No detectan todos los problemas de red</li>
+<li>Solo muestran información local</li>
+<li>Requieren otras herramientas para análisis más avanzados</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Usar ipconfig o ifconfig para verificar la IP del equipo</li>
+<li>Comprobar la puerta de enlace cuando hay problemas de red</li>
+<li>Combinar con herramientas como ping y traceroute</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Herramientas de Diagnóstico</p>
+
+</footer>
+
+</body>
+
+</html>

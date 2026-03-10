@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hyper-V</title>
+<link rel="stylesheet" href="../style/styleHyperV.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Hyper-V</h1>
+<p>Virtualización en entornos Windows</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es Hyper-V?</h2>
+
+<p>
+
+<b>Hyper-V</b> es la plataforma de virtualización desarrollada por Microsoft que permite ejecutar múltiples sistemas operativos en una misma computadora física mediante máquinas virtuales.
+
+</p>
+
+<p>
+
+Está disponible en <b>Windows Server</b> y en algunas versiones de <b>Windows 10 y Windows 11</b>.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve?</h2>
+
+<ul>
+
+<li>Crear máquinas virtuales</li>
+<li>Probar sistemas operativos</li>
+<li>Simular redes informáticas</li>
+<li>Ejecutar servidores virtuales</li>
+<li>Optimizar el uso del hardware</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Qué es una máquina virtual</h2>
+
+<p>
+
+Una máquina virtual es un sistema operativo que se ejecuta dentro de otro sistema mediante virtualización.
+
+</p>
+
+<pre>
+
+Servidor físico
+│
+├── VM 1 (Linux)
+├── VM 2 (Windows Server)
+└── VM 3 (Firewall)
+
+</pre>
+
+<p>
+
+Cada máquina virtual tiene su propia memoria, disco, red y sistema operativo.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Componentes principales de Hyper-V</h2>
+
+<ul>
+
+<li><b>Hypervisor</b> → controla la virtualización del hardware.</li>
+<li><b>Máquinas virtuales</b> → sistemas operativos virtualizados.</li>
+<li><b>Virtual Switch</b> → redes virtuales.</li>
+<li><b>Administrador de Hyper-V</b> → herramienta de gestión.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Switch virtual de Hyper-V</h2>
+
+<p>
+
+Hyper-V utiliza switches virtuales para conectar las máquinas virtuales entre sí o con la red física.
+
+</p>
+
+<ul>
+
+<li>External Switch</li>
+<li>Internal Switch</li>
+<li>Private Switch</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de switch virtual</h2>
+
+<ul>
+
+<li><b>External</b> → conecta la máquina virtual con la red física.</li>
+
+<li><b>Internal</b> → comunicación entre host y máquinas virtuales.</li>
+
+<li><b>Private</b> → comunicación solo entre máquinas virtuales.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de Hyper-V</h2>
+
+<ul>
+
+<li>Integrado en Windows</li>
+<li>Ideal para entornos Windows Server</li>
+<li>Buena integración con Active Directory</li>
+<li>Permite crear laboratorios de red</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Limitaciones</h2>
+
+<ul>
+
+<li>No está disponible en todas las versiones de Windows</li>
+<li>Requiere hardware compatible con virtualización</li>
+<li>Puede consumir muchos recursos</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Requisitos básicos</h2>
+
+<ul>
+
+<li>CPU con soporte de virtualización (Intel VT-x o AMD-V)</li>
+<li>Al menos 8 GB de RAM recomendados</li>
+<li>Windows Pro, Enterprise o Windows Server</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Uso en administración de redes</h2>
+
+<p>
+
+Hyper-V es muy utilizado para crear laboratorios de redes virtuales donde se pueden simular servidores, routers, firewalls y otros dispositivos.
+
+</p>
+
+<p>
+
+Esto permite realizar pruebas sin afectar la infraestructura real.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas</h2>
+
+<ul>
+
+<li>Asignar memoria adecuada a las máquinas virtuales</li>
+<li>Separar redes virtuales para pruebas</li>
+<li>Realizar copias de seguridad de las máquinas virtuales</li>
+<li>Monitorear el uso de recursos</li>
+
+</ul>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Virtualización</p>
+
+</footer>
+
+</body>
+
+</html>

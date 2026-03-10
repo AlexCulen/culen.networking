@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Firewall de Red</title>
+<link rel="stylesheet" href="../style/styleFirewall.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>Firewall de Red</h1>
+<p>Conceptos esenciales de seguridad en redes</p>
+
+</header>
+
+<section>
+
+<div class="card">
+
+<h2>¿Qué es un Firewall?</h2>
+
+<p>
+
+Un firewall es un sistema de seguridad de red que controla y filtra el tráfico que entra y sale de una red.
+
+</p>
+
+<p>
+
+Su función principal es proteger los dispositivos de accesos no autorizados, ataques o tráfico malicioso.
+
+</p>
+
+<p>
+
+El firewall analiza cada paquete de datos y decide si debe permitirlo o bloquearlo según un conjunto de reglas.
+
+</p>
+
+</div>
+
+
+<div class="card">
+
+<h2>¿Para qué sirve un Firewall?</h2>
+
+<ul>
+
+<li>Proteger redes internas contra accesos externos</li>
+<li>Controlar el tráfico de red</li>
+<li>Prevenir ataques informáticos</li>
+<li>Bloquear conexiones no autorizadas</li>
+<li>Aplicar políticas de seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Cómo funciona un Firewall</h2>
+
+<p>
+
+El firewall analiza el tráfico de red comparándolo con una lista de reglas configuradas por el administrador.
+
+</p>
+
+<p>
+
+Estas reglas determinan si un paquete debe ser:
+
+</p>
+
+<ul>
+
+<li>Permitido</li>
+<li>Bloqueado</li>
+<li>Redirigido</li>
+<li>Registrado en logs</li>
+
+</ul>
+
+<p>
+
+La decisión se basa en información como:
+
+</p>
+
+<ul>
+
+<li>Dirección IP origen</li>
+<li>Dirección IP destino</li>
+<li>Puerto</li>
+<li>Protocolo</li>
+<li>Tipo de tráfico</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Tipos de Firewall</h2>
+
+<ul>
+
+<li><b>Firewall de filtrado de paquetes</b> → analiza paquetes individuales.</li>
+
+<li><b>Firewall Stateful</b> → analiza el estado de las conexiones.</li>
+
+<li><b>Firewall Proxy</b> → actúa como intermediario entre cliente y servidor.</li>
+
+<li><b>Firewall de próxima generación (NGFW)</b> → incluye inspección profunda de paquetes, control de aplicaciones y prevención de intrusiones.</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ubicación del Firewall en la red</h2>
+
+<p>
+
+Los firewalls normalmente se ubican entre la red interna y la red externa (Internet).
+
+</p>
+
+<p>
+
+Ejemplo de arquitectura básica:
+
+</p>
+
+<pre>
+
+Internet
+   |
+Firewall
+   |
+Switch
+   |
+Red interna
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplo de reglas de Firewall</h2>
+
+<pre>
+
+Permitir tráfico HTTP
+IP origen: cualquier
+IP destino: servidor web
+Puerto: 80
+Acción: permitir
+
+Bloquear acceso SSH externo
+IP origen: Internet
+IP destino: red interna
+Puerto: 22
+Acción: bloquear
+
+</pre>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ventajas de un Firewall</h2>
+
+<ul>
+
+<li>Protección contra accesos no autorizados</li>
+<li>Control del tráfico de red</li>
+<li>Mejora la seguridad de la red</li>
+<li>Permite implementar políticas de seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Desventajas de un Firewall</h2>
+
+<ul>
+
+<li>Configuraciones incorrectas pueden generar vulnerabilidades</li>
+<li>No protege contra ataques internos</li>
+<li>Puede afectar el rendimiento si está mal configurado</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Buenas prácticas de configuración</h2>
+
+<ul>
+
+<li>Permitir solo el tráfico necesario</li>
+<li>Bloquear todo el tráfico no utilizado</li>
+<li>Actualizar regularmente las reglas</li>
+<li>Registrar eventos y monitorear logs</li>
+<li>Utilizar múltiples capas de seguridad</li>
+
+</ul>
+
+</div>
+
+
+<div class="card">
+
+<h2>Ejemplos de Firewalls</h2>
+
+<ul>
+
+<li>Firewalls integrados en routers</li>
+<li>Firewalls dedicados de hardware</li>
+<li>Firewalls de software</li>
+<li>Firewalls en la nube</li>
+
+</ul>
+
+</div>
+
+
+</section>
+
+<footer>
+
+<p>Manual de Administración de Redes - Seguridad de Red</p>
+
+</footer>
+
+</body>
+
+</html>
