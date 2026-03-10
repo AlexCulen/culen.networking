@@ -133,18 +133,53 @@ footer {
 
 span { color: var(--accent-2); font-weight: 600; }
 
-/* === Responsive === */
-@media (max-width: 768px) {
-    .menu-btn { display: block; }
-    .menu-list {
-        display: none;
-        position: absolute;
-        top: 60px; right: 20px;
-        flex-direction: column;
-        background: var(--card);
-        border-radius: 10px;
-        box-shadow: var(--shadow);
-        padding: 10px;
+/* ========================= */
+/* RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 900px){
+
+    header h1{
+        font-size:1.6rem;
+        text-align:center;
     }
-    .menu-list.show { display: flex; }
+
+    header p{
+        text-align:center;
+    }
+
+    section{
+        padding:20px;
+    }
+
+}
+
+@media (max-width: 600px){
+
+    header{
+        padding:20px;
+    }
+
+    header h1{
+        font-size:1.4rem;
+    }
+
+    nav{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    nav a{
+        width:100%;
+        text-align:center;
+    }
+
+    .card{
+        padding:18px;
+    }
+
+    table{
+        font-size:14px;
+    }
+
 }

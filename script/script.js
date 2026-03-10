@@ -90,7 +90,7 @@ document.addEventListener('DOMContentLoaded', () => {
             actionButton.addEventListener('click', () => {
                 actionButton.disabled = true;
                 actionButton.textContent = "Cargando...";
-                window.location.href = selectedOptionUrl;
+                window.location.href = "/culen.networking/html/" + selectedOptionUrl;
             });
             resultContainer.appendChild(actionButton);
         }
